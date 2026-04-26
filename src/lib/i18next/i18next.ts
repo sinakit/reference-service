@@ -4,7 +4,6 @@ import { i18n } from 'i18next';
 import * as i18nextMiddleware from 'i18next-http-middleware';
 import { resolve } from 'path';
 
-import { format } from './i18next.helper';
 import { T } from '@common';
 
 // eslint-disable-next-line @typescript-eslint/no-var-requires
@@ -28,8 +27,7 @@ export class I18NextLib {
         returnEmptyString: true, // Not allows empty string cause some error on react component
         saveMissing: true, // calls save missing key function on backend if key not found
         interpolation: {
-          escapeValue: false, // react already safes from xss
-          format
+          escapeValue: false
         },
         detection: {
           order: ['header', 'querystring'], // order and from where user language should be detected

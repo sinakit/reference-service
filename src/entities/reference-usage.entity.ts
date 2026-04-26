@@ -7,8 +7,8 @@ import { T } from '@common';
 @Index('idx_reference_usage_lookup', ['referenceType', 'referenceId', 'usageStatus'])
 @Index('idx_reference_usage_used_by', ['usedByService', 'usedByEntity', 'usedByEntityId'])
 export class ReferenceUsageEntity {
-  @PrimaryGeneratedColumn('uuid')
-  id!: string;
+ @PrimaryGeneratedColumn()
+  id!: number;
 
   @Column({ type: 'enum', enum: T.ReferenceType })
   referenceType!: T.ReferenceType;
