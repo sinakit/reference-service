@@ -88,6 +88,14 @@
     "transform": {
       "^.+\\.(t|j)s$": "ts-jest"
     },
+    "moduleNameMapper": {
+      "^@common$": "<rootDir>/common",
+      "^@entities$": "<rootDir>/entities",
+      "^@repositories$": "<rootDir>/repositories",
+      "^@api/(.*)$": "<rootDir>/api/$1",
+      "^@lib/(.*)$": "<rootDir>/lib/$1",
+      "^@events$": "<rootDir>/events"
+    },
     "collectCoverageFrom": [
       "**/*.(t|j)s"
     ],
