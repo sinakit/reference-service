@@ -1,0 +1,90 @@
+{
+  "module": [
+    { "language": "en", "name": "Catalog", "description": "Product and category management" },
+    { "language": "kh", "name": "កាតាឡុក", "description": "ការគ្រប់គ្រងផលិតផលនិងប្រភេទ" }
+  ],
+  "permissions": [
+    {
+      "key": "catalog.product.view",
+      "translations": [
+        { "language": "en", "name": "View Products", "description": "View product list and details" },
+        { "language": "kh", "name": "មើលផលិតផល", "description": null }
+      ],
+      "resources": [
+        { "method": "GET", "path": "/api/products", "paramIndex": null, "description": "List all products" },
+        { "method": "GET", "path": "/api/products/:id", "paramIndex": "3", "description": "Get product by ID" }
+      ]
+    },
+    {
+      "key": "catalog.product.create",
+      "translations": [
+        { "language": "en", "name": "Create Product", "description": "Create a new product" },
+        { "language": "kh", "name": "បង្កើតផលិតផល", "description": null }
+      ],
+      "resources": [
+        { "method": "POST", "path": "/api/products", "paramIndex": null, "description": "Create a new product" }
+      ]
+    },
+    {
+      "key": "catalog.product.update",
+      "translations": [
+        { "language": "en", "name": "Update Product", "description": "Edit existing product details" },
+        { "language": "kh", "name": "កែប្រែផលិតផល", "description": null }
+      ],
+      "resources": [
+        { "method": "PATCH", "path": "/api/products/:id", "paramIndex": "3", "description": "Update a product" }
+      ]
+    },
+    {
+      "key": "catalog.product.delete",
+      "translations": [
+        { "language": "en", "name": "Delete Product", "description": "Remove a product" },
+        { "language": "kh", "name": "លុបផលិតផល", "description": null }
+      ],
+      "resources": [
+        { "method": "DELETE", "path": "/api/products/:id", "paramIndex": "3", "description": "Delete a product" }
+      ]
+    },
+    {
+      "key": "catalog.category.view",
+      "translations": [
+        { "language": "en", "name": "View Categories", "description": "View category list and details" },
+        { "language": "kh", "name": "មើលប្រភេទ", "description": null }
+      ],
+      "resources": [
+        { "method": "GET", "path": "/api/categories", "paramIndex": null, "description": "List all categories" },
+        { "method": "GET", "path": "/api/categories/:id", "paramIndex": "3", "description": "Get category by ID" }
+      ]
+    },
+    {
+      "key": "catalog.category.create",
+      "translations": [
+        { "language": "en", "name": "Create Category", "description": "Create a new category" },
+        { "language": "kh", "name": "បង្កើតប្រភេទ", "description": null }
+      ],
+      "resources": [
+        { "method": "POST", "path": "/api/categories", "paramIndex": null, "description": "Create a new category" }
+      ]
+    },
+    {
+      "key": "catalog.category.update",
+      "translations": [
+        { "language": "en", "name": "Update Category", "description": "Edit existing category" },
+        { "language": "kh", "name": "កែប្រែប្រភេទ", "description": null }
+      ],
+      "resources": [
+        { "method": "PATCH", "path": "/api/categories/:id", "paramIndex": "3", "description": "Update a category" }
+      ]
+    },
+    {
+      "key": "catalog.category.delete",
+      "translations": [
+        { "language": "en", "name": "Delete Category", "description": "Remove a category" },
+        { "language": "kh", "name": "លុបប្រភេទ", "description": null }
+      ],
+      "resources": [
+        { "method": "DELETE", "path": "/api/categories/:id", "paramIndex": "3", "description": "Delete a category" }
+      ]
+    }
+  ]
+}
